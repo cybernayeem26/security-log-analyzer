@@ -1,6 +1,7 @@
 import re
 from collections import defaultdict, Counter
 import csv
+import os
 
 FAILED_PATTERN = r"login failed.*ip=([\d\.]+)"
 SUCCESS_PATTERN = r"login success.*ip=([\d\.]+)"
@@ -39,6 +40,9 @@ def analyze_logs(file_path):
 
 
 def export_csv(report, filename="reports/report.csv"):
+
+    os.makedirs("reports", exist_ok=True)
+
     with open(filename, "w", newline="") as file:
         writer = csv.writer(file)
 
