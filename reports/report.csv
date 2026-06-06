@@ -1,8 +1,0 @@
-Metric,Value
-Total Logs,11
-Failed Attempts,8
-Successful Logins,1
-
-Suspicious IPs
-10.10.10.1,3
-10.10.10.2,5

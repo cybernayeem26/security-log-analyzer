@@ -1,0 +1,10 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary files
+temp.log
+
+# Generated reports
+reports/*.csv
+reports/*.json
